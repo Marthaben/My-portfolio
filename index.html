@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ============================================================
+       SEO META TAGS — edit title/description/keywords as needed
+       ============================================================ -->
+  <title>Martha Benyamin | AI & Data Science Portfolio</title>
+  <meta name="description" content="Portfolio of Martha Benyamin — AI & Data Science student passionate about Machine Learning, NLP, and intelligent solutions." />
+  <meta name="keywords" content="Martha Benyamin, AI, Data Science, Machine Learning, NLP, Python, Portfolio, EELU" />
+  <meta name="author" content="Martha Benyamin" />
+
+  <!-- Open Graph (social sharing preview) -->
+  <meta property="og:title" content="Martha Benyamin | AI & Data Science Portfolio" />
+  <meta property="og:description" content="AI & Data Science student building intelligent solutions." />
+  <meta property="og:type" content="website" />
+
+  <!-- ============================================================
+       FONTS — Space Grotesk (display) + Inter (body)
+       ============================================================ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <!-- Logo/brand — injected by JS from data.personal.name -->
+      <a href="#hero" class="nav-logo" id="nav-logo"></a>
+
+      <!-- Desktop nav links — injected by JS -->
+      <ul class="nav-links" id="nav-links"></ul>
+
+      <!-- Right controls -->
+      <div class="nav-controls">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light mode">
+          <i class="fas fa-moon" id="theme-icon"></i>
+        </button>
+        <button class="nav-hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile drawer -->
+    <ul class="nav-mobile" id="nav-mobile"></ul>
+  </nav>
+
+
+  <!-- ============================================================
+       HERO SECTION
+       ============================================================ -->
+  <section id="hero">
+    <!-- Animated neural network canvas sits behind content -->
+    <canvas id="neural-canvas" aria-hidden="true"></canvas>
+
+    <div class="hero-content reveal">
+      <p class="hero-greeting" id="hero-greeting"></p>
+      <h1 class="hero-name" id="hero-name"></h1>
+      <!-- Typing effect target -->
+      <h2 class="hero-title">
+        <span id="typing-target"></span><span class="cursor">|</span>
+      </h2>
+      <p class="hero-bio" id="hero-bio"></p>
+
+      <!-- CTA Buttons — injected by JS -->
+      <div class="hero-ctas" id="hero-ctas"></div>
+    </div>
+
+    <!-- Scroll hint -->
+    <div class="scroll-hint" aria-hidden="true">
+      <span></span>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       ABOUT SECTION
+       ============================================================ -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">About Me</h2>
+      <div class="about-grid">
+        <!-- Avatar / decorative side -->
+        <div class="about-visual reveal">
+          <div class="avatar-frame">
+            <div class="avatar-initials" id="avatar-initials"></div>
+          </div>
+          <!-- Quick stats pills -->
+          <div class="about-stats" id="about-stats"></div>
+        </div>
+
+        <!-- Text side -->
+        <div class="about-text reveal">
+          <p id="about-body"></p>
+          <!-- Education card embedded in about -->
+          <div class="edu-card" id="edu-card"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SKILLS SECTION
+       ============================================================ -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title reveal">Skills</h2>
+      <!-- Skill groups injected by JS -->
+      <div class="skills-grid" id="skills-grid"></div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       PROJECTS SECTION
+       ============================================================ -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Projects</h2>
+      <div class="projects-grid" id="projects-grid"></div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       CERTIFICATIONS SECTION
+       ============================================================ -->
+  <section id="certifications" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title reveal">Certifications</h2>
+      <!-- Timeline injected by JS -->
+      <div class="cert-timeline" id="cert-timeline"></div>
+      <!-- View all link injected by JS -->
+      <div class="cert-cta reveal" id="cert-cta"></div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       LANGUAGES SECTION
+       ============================================================ -->
+  <section id="languages" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Languages</h2>
+      <div class="languages-grid" id="languages-grid"></div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       CONTACT SECTION
+       ============================================================ -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title reveal">Get In Touch</h2>
+      <p class="section-subtitle reveal" id="contact-subtitle"></p>
+      <div class="contact-grid">
+        <!-- Info cards -->
+        <div class="contact-info" id="contact-info"></div>
+
+        <!-- Contact form -->
+        <div class="contact-form-wrap reveal">
+          <div class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="cf-name">Name</label>
+              <input type="text" id="cf-name" placeholder="Your name" autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="cf-email">Email</label>
+              <input type="email" id="cf-email" placeholder="your@email.com" autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" rows="5" placeholder="Your message…"></textarea>
+            </div>
+            <button type="button" class="btn btn-primary" id="form-send">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+            <p class="form-note" id="form-note"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer id="footer">
+    <div class="container footer-inner">
+      <p id="footer-copy"></p>
+      <div class="footer-links" id="footer-links"></div>
+    </div>
+  </footer>
+
+
+  <!-- ============================================================
+       BACK TO TOP BUTTON
+       ============================================================ -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+
+  <!-- ============================================================
+       SCRIPTS — data.js must load before script.js
+       ============================================================ -->
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
