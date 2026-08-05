@@ -21,7 +21,7 @@ const PORTFOLIO = {
     location:   "Asyut, Egypt",
     email:      "marthabenyamin10@gmail.com",
     linkedin:   "https://linkedin.com/in/martha-benyamin",
-    cv:         "https://acrobat.adobe.com/id/urn:aaid:sc:EU:85deef4f-f11f-42cf-be71-b5fcd69f08aa",     
+    cv:         "https://acrobat.adobe.com/id/urn:aaid:sc:eu:3936ea2a-57b5-49e7-98a6-472b76f7d54e",     
     GitHub:     "https://github.com/Marthaben"          // replace "#" with your CV file URL
   },
 
@@ -42,7 +42,7 @@ const PORTFOLIO = {
 
     // CTA buttons — icon uses Font Awesome class names
     ctas: [
-      { label: "Download CV",   href: "https://acrobat.adobe.com/id/urn:aaid:sc:EU:85deef4f-f11f-42cf-be71-b5fcd69f08aa",                                          icon: "fas fa-download",   style: "primary" },
+      { label: "Download CV",   href: "https://acrobat.adobe.com/id/urn:aaid:sc:eu:3936ea2a-57b5-49e7-98a6-472b76f7d54e",                                          icon: "fas fa-download",   style: "primary" },
       { label: "Contact Me",    href: "#contact",                                   icon: "fas fa-envelope",   style: "secondary" },
       { label: "LinkedIn",      href: "https://linkedin.com/in/martha-benyamin",    icon: "fab fa-linkedin",   style: "outline",  target: "_blank" },
       { label: "GitHub",        href: "https://github.com/Marthaben",               icon: "fab fa-github",     style: "outline",  target: "_blank" }
