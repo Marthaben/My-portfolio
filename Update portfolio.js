@@ -21,7 +21,7 @@ const PORTFOLIO = {
     location:   "Asyut, Egypt",
     email:      "marthabenyamin10@gmail.com",
     linkedin:   "https://linkedin.com/in/martha-benyamin",
-    cv:         "https://acrobat.adobe.com/id/urn:aaid:sc:EU:85deef4f-f11f-42cf-be71-b5fcd69f08aa",     
+    cv:         "https://acrobat.adobe.com/id/urn:aaid:sc:EU:1a1ebb58-494a-4ed9-8502-ca8468e45fb6",
     GitHub:     "https://github.com/Marthaben"          // replace "#" with your CV file URL
   },
 
@@ -42,7 +42,7 @@ const PORTFOLIO = {
 
     // CTA buttons — icon uses Font Awesome class names
     ctas: [
-      { label: "Download CV",   href: "https://acrobat.adobe.com/id/urn:aaid:sc:eu:3936ea2a-57b5-49e7-98a6-472b76f7d54e",                                          icon: "fas fa-download",   style: "primary" },
+      { label: "Download CV",   href: "https://acrobat.adobe.com/id/urn:aaid:sc:EU:1a1ebb58-494a-4ed9-8502-ca8468e45fb6",                                          icon: "fas fa-download",   style: "primary" },
       { label: "Contact Me",    href: "#contact",                                   icon: "fas fa-envelope",   style: "secondary" },
       { label: "LinkedIn",      href: "https://linkedin.com/in/martha-benyamin",    icon: "fab fa-linkedin",   style: "outline",  target: "_blank" },
       { label: "GitHub",        href: "https://github.com/Marthaben",               icon: "fab fa-github",     style: "outline",  target: "_blank" }
@@ -100,7 +100,7 @@ const PORTFOLIO = {
       icon:  "fas fa-brain",
       type:  "bars",
       items: [
-        { name: "Machine Learning",             level: 96 },
+        { name: "Machine Learning",             level: 90 },
         { name: "Data Preprocessing",           level: 92 },
         { name: "Data Analysis",                level: 87 },
         { name: "Exploratory Data Analysis",    level: 100 },
